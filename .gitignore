@@ -1,0 +1,39 @@
+# ============================================
+#  Machine Learning / Data Science Template
+# ============================================
+
+# --- Python cache & bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.swp
+
+# --- Jupyter / Colab ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+*.ipynb~
+
+# --- Data & Models ---
+data/
+!data/.gitkeep
+results/
+!results/.gitkeep
+models_checkpoints/
+!models_checkpoints/.gitkeep
+
+# --- Reports & Figures ---
+reports/figures/
+reports/README_assets/
+!reports/README_assets/.gitkeep
+
+# --- Environment / Secrets ---
+.env
+kaggle.json
+
+# --- IDE / System files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

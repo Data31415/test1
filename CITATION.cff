@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as follows."
+title: "Machine Learning Project Template (Colab-ready, Reproducible, Modular)"
+version: 1.0.0
+date-released: 2025-01-01
+authors:
+  - family-names: YourLastName
+    given-names: YourFirstName
+    orcid: 0000-0000-0000-0000
+repository-code: "https://github.com/YOUR_USERNAME/YOUR_REPOSITORY"
+license: MIT
+abstract: >
+  A reusable Machine Learning project template for computer vision, NLP,
+  and data science tasks. Designed for end-to-end workflows with reproducibility,
+  CI checks, and modular source code structure. Compatible with TensorFlow,
+  PyTorch, and scikit-learn.
+keywords:
+  - machine learning
+  - deep learning
+  - template
+  - reproducibility
+preferred-citation:
+  type: software
+  title: "Machine Learning Project Template"
+  authors:
+    - family-names: YourLastName
+      given-names: YourFirstName
+  year: 2025
+  url: "https://github.com/YOUR_USERNAME/YOUR_REPOSITORY"

@@ -1,0 +1,16 @@
+name: ml-template
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - tensorflow=2.15
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - opencv
+  - pip
+  - pip:
+      - albumentations
+      - tqdm
